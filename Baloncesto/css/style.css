@@ -1,0 +1,131 @@
+/*
+    Hoja de Estilos para el sitio web de Baloncesto
+    Archivo: style.css
+*/
+
+:root {
+    --color-principal: #0047AB; /* Azul NBA */
+    --color-secundario: #BA0C2F; /* Rojo de Contraste */
+    --color-fondo: #f4f4f9;
+    --color-claro: white;
+    --color-oscuro: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-oscuro);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-principal);
+    color: var(--color-claro);
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+}
+
+nav a {
+    color: var(--color-claro);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    background-color: var(--color-secundario);
+    transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #8c0a23; /* Rojo más oscuro al pasar el ratón */
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: var(--color-claro);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: var(--color-principal);
+    border-bottom: 3px solid var(--color-secundario);
+    padding-bottom: 8px;
+    margin-top: 0;
+    font-size: 1.8em;
+}
+
+/* Estilo para las tarjetas de contenido (jugadores/equipos) */
+.content-card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    background-color: #e9e9e9;
+    transition: transform 0.2s;
+    display: flex; /* Para alinear imagen y texto */
+    align-items: center; /* Centrar verticalmente */
+    gap: 20px; /* Espacio entre imagen y texto */
+}
+
+.content-card:hover {
+    transform: translateY(-5px); /* Efecto de elevación al pasar el ratón */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content-card h3 {
+    margin-top: 0;
+    color: var(--color-secundario);
+    font-size: 1.4em;
+}
+
+.content-card img {
+    max-width: 120px; /* Tamaño de las imágenes en las tarjetas */
+    height: auto;
+    border-radius: 5px;
+    object-fit: cover; /* Asegura que la imagen se ajuste bien */
+    flex-shrink: 0; /* Evita que la imagen se encoja */
+}
+
+/* Estilo específico para la página de Leyendas (opcional, para diferenciar) */
+#leyendas-header {
+    background-color: #8D99AE; /* Color gris/plata para leyendas */
+}
+#leyendas-header h1 {
+    color: var(--color-secundario);
+}
+.leyenda-card h3 {
+    color: var(--color-principal);
+}
+
+/* Estilo específico para la página de Equipos (opcional, para diferenciar) */
+#equipos-header {
+    background-color: var(--color-secundario);
+}
+#equipos-header h1 {
+    color: var(--color-claro);
+}
+.equipo-card h3 {
+    color: var(--color-principal);
+}
+
+/* Estilo para imágenes de encabezado/portada */
+.header-image {
+    max-width: 100%;
+    height: 200px; /* Altura fija para la imagen de portada */
+    object-fit: cover; /* Recorta la imagen para cubrir el área */
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
